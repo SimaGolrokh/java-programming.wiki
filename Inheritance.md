@@ -13,7 +13,7 @@ It allows a new class (subclass or derived class) to inherit the properties and 
 Inheritance allows for the reuse of existing code, reducing redundancy and promoting code maintenance.
 * Method Overriding:
 
-It allows a subclass to provide a specific implementation of a method that is already defined in its superclass, enhancing the * * * functionality.
+It allows a subclass to provide a specific implementation of a method that is already defined in its superclass, enhancing the functionality.
 * Polymorphism:
 
 Inheritance supports polymorphism, which allows one interface to be used for a general class of actions. The specific action is determined by the exact nature of the situation.
